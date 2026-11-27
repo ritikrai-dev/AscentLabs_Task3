@@ -1,0 +1,18 @@
+{
+  "name": "passentry",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "workspaces": ["apps/web", "apps/api"],
+  "scripts": {
+    "dev": "npm run dev --workspace @passentry/web",
+    "dev:web": "npm run dev --workspace @passentry/web",
+    "dev:api": "npm run dev --workspace @passentry/api",
+    "start": "npm run start --workspace @passentry/api",
+    "seed:admin": "npm run seed:admin --workspace @passentry/api",
+    "build": "npm run build --workspace @passentry/web",
+    "test:api": "npm test --workspace @passentry/api",
+    "preview": "npm run preview --workspace @passentry/web"
+  },
+  "engines": { "node": ">=22.12.0 <23" }
+}
